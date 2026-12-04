@@ -12,7 +12,7 @@ I hold a master’s degree in Computer Science and Information Engineering from 
 
 My master’s thesis studies how to map CVE descriptions to MITRE ATT&CK techniques. I prepared the data with Python and pandas, compared three models using PyTorch and Hugging Face Transformers, selected checkpoints on the validation set, and evaluated on the test set.
 
-[專案與實驗結果 / Project and results](https://github.com/AJie913/cve-to-attack-securebert) · [SecureBERT notebook](https://github.com/AJie913/cve-to-attack-securebert/blob/main/cve2tech/securebert/standard/ablation/exp03_training_strategy_multi_label_securebert.ipynb)
+[專案與實驗結果 / Project and results](https://github.com/AJie913/cve-to-attack-securebert) · [SecureBERT notebook](https://github.com/AJie913/cve-to-attack-securebert/blob/main/notebooks/securebert/exp03_training_strategy.ipynb)
 
 ### 早期 LLM / RAG 探索 | Early LLM / RAG research
 
