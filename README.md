@@ -19,7 +19,7 @@ Master's thesis: multi-label classification that maps CVE descriptions to MITRE 
 - **資料 / Data：** 以 Python 與 pandas 依 CVE-ID 清除重複與跨集合重疊，建立互斥的訓練、驗證與測試資料。 / Used Python and pandas to remove duplicates and cross-split overlap by CVE-ID, building disjoint training, validation, and test sets.
 - **模型 / Modeling：** 以 PyTorch 與 Hugging Face Transformers 比較三種模型，依 validation 選擇 checkpoint，test set 僅用於最終評估。 / Compared three models with PyTorch and Hugging Face Transformers, selecting checkpoints on validation and reserving the test set for final evaluation.
 
-[專案與實驗結果 / Project and results](https://github.com/AJie913/cve-to-attack-securebert) · [SecureBERT notebook](https://github.com/AJie913/cve-to-attack-securebert/blob/main/notebooks/securebert/exp03_training_strategy.ipynb)
+測試結果紀錄 / Saved test results · [SecureBERT Baseline](https://github.com/AJie913/cve-to-attack-securebert/blob/c6e7825938593916abc97fd4348e7f02abcba637/notebooks/securebert/baseline.ipynb) · [SecureBERT Exp03](https://github.com/AJie913/cve-to-attack-securebert/blob/c6e7825938593916abc97fd4348e7f02abcba637/notebooks/securebert/exp03_training_strategy.ipynb) · [SciBERT Exp03](https://github.com/AJie913/cve-to-attack-securebert/blob/c6e7825938593916abc97fd4348e7f02abcba637/notebooks/scibert/exp03_training_strategy.ipynb) · [SecBERT Exp03](https://github.com/AJie913/cve-to-attack-securebert/blob/c6e7825938593916abc97fd4348e7f02abcba637/notebooks/secbert/exp03_training_strategy.ipynb)
 
 **早期 LLM / RAG 探索 | Early LLM / RAG research** — 研究初期也以 LLM 與 RAG 探索同一項映射任務，原型包含 LangChain、Chroma 向量檢索與 cross-encoder 重排序。 / Earlier in the research, I explored LLMs and RAG for the same task, prototyping with LangChain, Chroma vector retrieval, and cross-encoder reranking.
 
